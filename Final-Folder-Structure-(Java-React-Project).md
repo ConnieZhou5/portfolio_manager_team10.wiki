@@ -4,7 +4,7 @@ portfolio-manager/
 ├── backend/                       # Spring Boot app
 │   ├── src/
 │   │   ├── main/
-│   │   │   ├── java/com/yourteam/portfolio/
+│   │   │   ├── java/com/portfolio/
 │   │   │   │   ├── controller/     # API endpoints
 │   │   │   │   ├── model/          # Entity classes
 │   │   │   │   ├── repository/     # DB access logic
