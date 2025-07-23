@@ -1,3 +1,4 @@
+```
 portfolio-manager/
 │
 ├── backend/                       # Spring Boot app
@@ -21,3 +22,4 @@ portfolio-manager/
 │   └── package.json
 │
 └── README.md
+```
