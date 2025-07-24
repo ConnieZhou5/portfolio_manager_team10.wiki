@@ -1,3 +1,4 @@
+```
 CREATE DATABASE IF NOT EXISTS portfolio_db;
 USE portfolio_db;
 
@@ -9,3 +10,4 @@ CREATE TABLE PortfolioItem (
   buy_date DATE NULL,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+```
