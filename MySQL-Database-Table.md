@@ -11,4 +11,23 @@ CREATE TABLE PortfolioItem (
 );
 
 
+-- Daily values (keep 30 days)
+CREATE TABLE portfolio_daily_values (
+    id BIGINT PRIMARY KEY,
+    snapshot_date DATE NOT NULL,
+    total_value DECIMAL(10,2) NOT NULL,
+    investments_value DECIMAL(10,2) NOT NULL,
+    cash_value DECIMAL(10,2) NOT NULL
+);
+
+-- Monthly summaries (keep 1 year)
+CREATE TABLE portfolio_monthly_summaries (
+    id BIGINT PRIMARY KEY,
+    year INT NOT NULL,
+    month INT NOT NULL,
+    total_value DECIMAL(10,2) NOT NULL,
+    monthly_gain DECIMAL(10,2) NOT NULL,
+    monthly_gain_percentage DECIMAL(10,2) NOT NULL
+);
+
 ```
