@@ -30,4 +30,10 @@ CREATE TABLE portfolio_monthly_summaries (
     monthly_gain_percentage DECIMAL(10,2) NOT NULL
 );
 
+CREATE TABLE cash_account (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    balance DECIMAL(10,2) NOT NULL,
+    last_updated DATETIME NOT NULL
+);
+
 ```
